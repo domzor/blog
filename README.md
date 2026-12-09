@@ -5,8 +5,7 @@ Visit [domzor.github.io/blog](https://domzor.github.io/blog/).
 
 ## Development
 
-Use Node.js 22.23.4+ (22.x), 24.16.0+ (24.x), or 26.3.0+ and npm. CI uses
-Node 24.16.0.
+Use Node.js 24.16.0+ (24.x) or 26.3.0+ and npm. CI uses Node 26.
 
 ```bash
 npm ci
