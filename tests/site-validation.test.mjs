@@ -1,13 +1,6 @@
 import assert from "node:assert/strict";
 import { execFile } from "node:child_process";
-import {
-  mkdtemp,
-  mkdir,
-  readFile,
-  rm,
-  symlink,
-  writeFile,
-} from "node:fs/promises";
+import { mkdtemp, mkdir, readFile, rm, symlink, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { test } from "node:test";
@@ -16,22 +9,18 @@ import { getFileInfo } from "prettier";
 
 const root = fileURLToPath(new URL("../", import.meta.url));
 
-test("the project build rejects broken internal links and assets", async t => {
+test("the project build rejects broken internal links and assets", async (t) => {
   const fixture = await mkdtemp(path.join(tmpdir(), "blog-link-check-"));
   t.after(() => rm(fixture, { recursive: true, force: true }));
 
   await mkdir(path.join(fixture, "src/pages"), { recursive: true });
-  await symlink(
-    path.join(root, "node_modules"),
-    path.join(fixture, "node_modules"),
-    "junction"
-  );
+  await symlink(path.join(root, "node_modules"), path.join(fixture, "node_modules"), "junction");
   await writeFile(
     path.join(fixture, "src/pages/index.astro"),
     '<html><body><a href="/blog/">Home</a><a href="/blog/missing/">Broken</a><a href="/wrong-base/">Wrong base</a><img src="/blog/missing.webp" alt=""></body></html>'
   );
 
-  const result = await new Promise(resolve => {
+  const result = await new Promise((resolve) => {
     execFile(
       process.execPath,
       [
@@ -55,10 +44,7 @@ test("the project build rejects broken internal links and assets", async t => {
 });
 
 test("format checks include AstroPaper configuration and MDX posts", async () => {
-  for (const file of [
-    "astro-paper.config.ts",
-    "src/content/posts/example.mdx",
-  ]) {
+  for (const file of ["astro-paper.config.ts", "src/content/posts/example.mdx"]) {
     const info = await getFileInfo(path.join(root, file), {
       ignorePath: path.join(root, ".prettierignore"),
     });
@@ -71,12 +57,6 @@ test("404 metadata does not advertise a canonical URL", async () => {
   const home = await readFile(path.join(root, "dist/index.html"), "utf8");
 
   assert.match(notFound, /<meta name="robots" content="noindex">/);
-  assert.doesNotMatch(
-    notFound,
-    /rel="canonical"|property="(?:og|twitter):url"/
-  );
-  assert.match(
-    home,
-    /rel="canonical" href="https:\/\/domzor\.github\.io\/blog\/"/
-  );
+  assert.doesNotMatch(notFound, /rel="canonical"|property="(?:og|twitter):url"/);
+  assert.match(home, /rel="canonical" href="https:\/\/domzor\.github\.io\/blog\/"/);
 });

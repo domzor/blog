@@ -6,16 +6,14 @@ import { buildTocTree } from "./buildTocTree";
 const TOC_HEADING = /^(table[ -]of[ -])?contents?$|^toc$/i;
 const HEADING_TAG = /^h([1-6])$/;
 
-const textOf = node =>
-  node.type === "text"
-    ? node.value
-    : (node.children ?? []).map(textOf).join("");
+const textOf = (node) =>
+  node.type === "text" ? node.value : (node.children ?? []).map(textOf).join("");
 
-const list = items => ({
+const list = (items) => ({
   type: "element",
   tagName: "ul",
   properties: {},
-  children: items.map(item => ({
+  children: items.map((item) => ({
     type: "element",
     tagName: "li",
     properties: {},
@@ -50,10 +48,9 @@ export const rehypeInlineToc =
     let target;
     const headings = [];
 
-    const walk = parent => {
+    const walk = (parent) => {
       parent.children?.forEach((node, index) => {
-        const level =
-          node.type === "element" && HEADING_TAG.exec(node.tagName)?.[1];
+        const level = node.type === "element" && HEADING_TAG.exec(node.tagName)?.[1];
         if (!level) return walk(node);
 
         const text = textOf(node).trim();
@@ -75,7 +72,7 @@ export const rehypeInlineToc =
 
     const collected = file.data.astro?.headings;
     if (collected) {
-      file.data.astro.headings = collected.filter(h => h.slug !== target.id);
+      file.data.astro.headings = collected.filter((h) => h.slug !== target.id);
     }
 
     target.parent.children.splice(target.index, 1, {
@@ -103,13 +100,12 @@ const POSTS_DIR = "src/content/posts/";
 const ATX_HEADING = /^ {0,3}#{1,6}\s+(.*?)(?:\s+#+)?\s*$/;
 const FENCE = /^ {0,3}(`{3,}|~{3,})(.*)$/;
 
-const usesTocHeading = source => {
+const usesTocHeading = (source) => {
   let fence = "";
   for (const line of source.split("\n")) {
     const [, marks, rest] = FENCE.exec(line) ?? [];
     if (fence) {
-      const closes =
-        marks?.[0] === fence[0] && marks.length >= fence.length && !rest.trim();
+      const closes = marks?.[0] === fence[0] && marks.length >= fence.length && !rest.trim();
       if (closes) fence = "";
     } else if (marks) {
       fence = marks;
@@ -138,7 +134,7 @@ export const inlineTocDeprecation = () => ({
         return;
       }
       const posts = files.filter(
-        file =>
+        (file) =>
           /\.mdx?$/.test(file) &&
           !basename(file).startsWith("_") &&
           usesTocHeading(readFileSync(join(dir, file), "utf8"))

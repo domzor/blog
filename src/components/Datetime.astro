@@ -37,20 +37,11 @@ const datetime = dayjs(isModified ? modDatetime : pubDatetime).tz(
 const date = datetime.format("D MMM, YYYY");
 ---
 
-<div
-  class:list={["text-muted-foreground flex items-center gap-x-2", className]}
->
-  <IconCalendar
-    class:list={[
-      "inline-block size-6 min-w-5.5",
-      { "scale-90": size === "sm" },
-    ]}
-  />
+<div class:list={["text-muted-foreground flex items-center gap-x-2", className]}>
+  <IconCalendar class:list={["inline-block size-6 min-w-5.5", { "scale-90": size === "sm" }]} />
   {
     isModified && (
-      <span class:list={["text-sm", { "sm:text-base": size === "lg" }]}>
-        {t.post.updatedAt}:
-      </span>
+      <span class:list={["text-sm", { "sm:text-base": size === "lg" }]}>{t.post.updatedAt}:</span>
     )
   }
   <time

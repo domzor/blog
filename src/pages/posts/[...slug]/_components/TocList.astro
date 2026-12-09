@@ -8,7 +8,7 @@ const { items } = Astro.props;
 
 <ol>
   {
-    items.map(item => (
+    items.map((item) => (
       <li>
         <a href={`#${item.slug}`}>{item.text}</a>
         {item.children.length > 0 && <Astro.self items={item.children} />}

@@ -5,13 +5,12 @@
  *
  * Tables inside `<ResponsiveTable>` (MDX) are skipped: it has its own wrapper.
  */
-export const rehypeTableWrapper = () => tree => {
-  const wrap = node => {
+export const rehypeTableWrapper = () => (tree) => {
+  const wrap = (node) => {
     if (!node.children) return;
-    if (node.type === "mdxJsxFlowElement" && node.name === "ResponsiveTable")
-      return;
+    if (node.type === "mdxJsxFlowElement" && node.name === "ResponsiveTable") return;
 
-    node.children = node.children.map(child => {
+    node.children = node.children.map((child) => {
       if (child.type === "element" && child.tagName === "table") {
         return {
           type: "element",

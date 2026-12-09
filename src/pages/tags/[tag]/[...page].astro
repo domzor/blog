@@ -42,12 +42,9 @@ const t = useTranslations(locale);
 
   <Breadcrumb />
 
-  <Main
-    pageTitle={`${t.pages.tagTitle}: ${tagName}`}
-    pageDesc={`${t.pages.tagDesc} "${tagName}".`}
-  >
+  <Main pageTitle={`${t.pages.tagTitle}: ${tagName}`} pageDesc={`${t.pages.tagDesc} "${tagName}".`}>
     <ul>
-      {page.data.map(data => <Card {...data} />)}
+      {page.data.map((data) => <Card {...data} />)}
     </ul>
   </Main>
 

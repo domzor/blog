@@ -25,7 +25,7 @@ const posts = defineCollection({
       timezone: z
         .string()
         .optional()
-        .transform(tz => tz || undefined),
+        .transform((tz) => tz || undefined),
     }),
 });
 
