@@ -60,3 +60,13 @@ test("404 metadata does not advertise a canonical URL", async () => {
   assert.doesNotMatch(notFound, /rel="canonical"|property="(?:og|twitter):url"/);
   assert.match(home, /rel="canonical" href="https:\/\/domzor\.github\.io\/blog\/"/);
 });
+
+test("the Bluesky profile link renders an accessible icon", async () => {
+  const home = await readFile(path.join(root, "dist/index.html"), "utf8");
+  const link = home.match(
+    /<a\b[^>]*href="https:\/\/bsky\.app\/profile\/domzor\.bsky\.social"[^>]*>[\s\S]*?<\/a>/
+  );
+  assert.ok(link, "Bluesky profile link must exist");
+  assert.match(link[0], /<svg\b[\s\S]*?<\/svg>/);
+  assert.match(link[0], /<span class="sr-only">Dom&#39;s blog on Bluesky<\/span>/);
+});
