@@ -18,13 +18,5 @@ export default [
     },
   },
   { rules: { "no-console": "error" } },
-  {
-    ignores: [
-      "build/**",
-      ".docusaurus/**",
-      "dist/**",
-      ".astro/**",
-      "public/pagefind/**",
-    ],
-  },
+  { ignores: ["dist/**", ".astro/**", "public/pagefind/**"] },
 ];

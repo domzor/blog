@@ -1,7 +1,7 @@
 {
   "extends": "astro/tsconfigs/strict",
   "include": [".astro/types.d.ts", "**/*"],
-  "exclude": ["build", ".docusaurus", "dist", "public/pagefind"],
+  "exclude": ["dist", "public/pagefind"],
   "compilerOptions": {
     "paths": {
       "@/*": ["./src/*"],
