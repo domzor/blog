@@ -1,13 +1,11 @@
 ---
-slug: top-10-games-2025
 title: My top 10 games of 2025
-authors: dom
+pubDatetime: 2025-12-31T00:00:00Z
+description: "You won't BELIEVE what's #1 (it's Monster Hunter, duh)"
 tags: [games]
 ---
 
 You won't BELIEVE what's #1 (it's Monster Hunter, duh)
-
-{/* truncate */}
 
 I've been making a list of my top 10 games every year since 2019, but I haven't ever written up my thoughts on them. It's mostly for my own benefit since I have the memory of a goldfish, though I usually wound up posting on Twitter towards the end of December.
 
@@ -23,7 +21,7 @@ So without further ado...
 
 ### 10: Mario Kart World
 
-![](./mario-kart-world.webp)
+![](../../assets/blog/mario-kart-world.webp)
 
 If Mario Kart World wasn't the singular first party Switch 2 launch title, I'm not sure I would've picked it up. Maybe if I was a more competitive person I'd get more mileage out of it playing online, or if I had more space than my tiny apartment offers I'd get more enjoyment out of inviting friends over for split-screen multiplayer, but as it stands I don't feel like I got much value out of it.
 
@@ -35,7 +33,7 @@ I spent around 10 hours on it racing through each of the grand prix at 150cc, un
 
 ### 9: Absolum
 
-![](./absolum.webp)
+![](../../assets/blog/absolum.webp)
 
 This might have ended up higher on the list, but I haven't put quite as much time into it as I would've liked - I've only done 4 or 5 runs, with my longest taking me to the boss of the third region.
 
@@ -49,7 +47,7 @@ I initially discovered Absolum [on TikTok](https://www.tiktok.com/@mick.gordon/v
 
 ### 8: DOOM: The Dark Ages
 
-![](./doom-the-dark-ages.webp)
+![](../../assets/blog/doom-the-dark-ages.webp)
 
 It took around an hour of playing DOOM Eternal to discover the game wasn't for me, and 5 minutes of The Dark Ages to realise it absolutely is.
 
@@ -67,7 +65,7 @@ One last thing I want to mention is that I haven't actually finished The Dark Ag
 
 ### 7: Deadzone: Rogue
 
-![](./deadzone-rogue.webp)
+![](../../assets/blog/deadzone-rogue.webp)
 
 I've been looking for a fun FPS to hop into whenever I'm in the mood to shoot some dudes since I stopped playing Destiny 2 last year, and Deadzone: Rogue has been my drug of choice for the last few months.
 
@@ -79,7 +77,7 @@ I liked Deadzone: Rogue enough to buy it a second time when it released on conso
 
 ### 6: Borderlands 4
 
-![](./borderlands-4.webp)
+![](../../assets/blog/borderlands-4.webp)
 
 Third FPS in a row!
 
@@ -97,7 +95,7 @@ Other than some nasty technical issues (the PS5 version had a memory leak at lau
 
 ### 5: Pokémon Legends: Z-A
 
-![](./pokemon-legends-za.webp)
+![](../../assets/blog/pokemon-legends-za.webp)
 
 This was a surprise late addition to the list; I had a leftover Nintendo Switch Game Voucher I needed to use in the next few months, and I decided to pick it up on Christmas Eve after being a bit disappointed with Pokémon Violet earlier this year for a reason I'm fully aware is real dumb: no clothing customisation.
 
@@ -115,7 +113,7 @@ Wild ask, I know.
 
 ### 4: Hades 2
 
-![](./hades-2.webp)
+![](../../assets/blog/hades-2.webp)
 
 For some reason, I thought I wasn't going to like Hades 2.
 
@@ -139,7 +137,7 @@ I've only had a few successful runs of the initial path and one of the other; I'
 
 ### 3: BALL x PIT
 
-![](./ball-x-pit.webp)
+![](../../assets/blog/ball-x-pit.webp)
 
 The fourth roguelite on this list.
 
@@ -159,7 +157,7 @@ I believe the game still has [a demo available on Steam](https://store.steampowe
 
 ### 2: Ghost of Yōtei
 
-![](./ghost-of-yotei.webp)
+![](../../assets/blog/ghost-of-yotei.webp)
 
 I spent quite a bit of time agonising over whether I wanted to buy Ghost of Yōtei or not.
 
@@ -183,7 +181,7 @@ The only issue I have with Yōtei is that it's far too long - I unfortunately bu
 
 ### 1: Monster Hunter Wilds
 
-![](./monster-hunter-wilds.webp)
+![](../../assets/blog/monster-hunter-wilds.webp)
 
 Finally, the least surprising game to top this list for anyone that knows me.
 
@@ -211,25 +209,25 @@ A couple other games I played this year that deserve a shoutout, even if they di
 
 ### Clair Obscur: Expedition 33
 
-![](./expedition-33.webp)
+![](../../assets/blog/expedition-33.webp)
 
 Unfortunately Expedition 33's gameplay isn't for me, and I'm the type of person who can enjoy a game with bad story if the gameplay kicks ass but not the other way around. The story and wonderfully realised characters are clearly some of the best video games have to offer, but I only made it to around halfway through Act 2 before dropping the game. I'd like to get back to it at some point, though I'll likely need to buy it again and start over on PS5 since I played it on Game Pass and have no intention of resubscribing.
 
 ### Fantasy Life i: The Girl Who Steals Time
 
-![](./fantasy-life-i.webp)
+![](../../assets/blog/fantasy-life-i.webp)
 
 Fantasy Life i started out _so_ strong. A great class system that reminded me of FFXIV, fun combat/gathering/crafting, and a silly low-stakes (and often actually funny!) story. Then around 10 hours in it basically turned into an Animal Crossing clone; suddenly you're in charge of an island that you need to clear up and build houses for NPCs on that seems to be intrinsicly woven into most of the gameplay going forward. I immediately checked out. Maybe one day I'll get back to it when/if I'm ever in the mood for that type of game again, but for now it's shelved.
 
 ### Peak
 
-![](./peak.webp)
+![](../../assets/blog/peak.webp)
 
 This game was very fun for the 3 days my friends played it. I'm really glad Landfall and Aggro Crab went viral with it - both studios deserve it and I'm looking forward to what they put out in the future now that I imagine they have pretty good safety nets (instead of every game being make-or-break as it often is for indie studios) thanks to Peak's success.
 
 ### Haste
 
-![](./haste.webp)
+![](../../assets/blog/haste.webp)
 
 Speaking of Landfall and playing for 3 days, Haste is a very cool game that I didn't put nearly enough time into. The core gameplay is very fun, but it doesn't run all that well on my ROG Ally so I've only played for around 2 hours. Maybe one day I'll play it once I've built a new PC.
 
