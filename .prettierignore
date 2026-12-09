@@ -3,15 +3,15 @@
 
 # Except these files & folders
 !/src
+!/tests
 !/public
 !/.github
 !tsconfig.json
 !astro.config.ts
+!astro-paper.config.ts
+!copy-pagefind.mjs
 !package.json
 !.prettierrc
 !eslint.config.js
 !README.md
 !.vscode
-
-# Ignore MDX files
-*.mdx
