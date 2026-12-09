@@ -12,7 +12,6 @@ import {
 } from "@shikijs/transformers";
 import { transformerFileName } from "./src/utils/transformers/fileName";
 import { rehypeTableWrapper } from "./src/utils/rehypeTableWrapper";
-import { inlineTocDeprecation, rehypeInlineToc } from "./src/utils/rehypeInlineToc";
 import config from "./astro-paper.config";
 
 export default defineConfig({
@@ -23,7 +22,6 @@ export default defineConfig({
     sitemap({
       filter: (page) => config.features?.showArchives !== false || !/\/archives\/?$/.test(page),
     }),
-    inlineTocDeprecation(),
     linkValidator(),
   ],
   i18n: {
@@ -34,11 +32,8 @@ export default defineConfig({
     },
   },
   markdown: {
-    // Deprecated: the theme no longer uses remark-toc or remark-collapse. They
-    // stay in package.json so a customised config importing them still builds,
-    // and are removed in v8.
     processor: unified({
-      rehypePlugins: [rehypeHeadingIds, rehypeInlineToc, rehypeCallouts, rehypeTableWrapper],
+      rehypePlugins: [rehypeHeadingIds, rehypeCallouts, rehypeTableWrapper],
     }),
     shikiConfig: {
       themes: { light: "min-light", dark: "night-owl" },
