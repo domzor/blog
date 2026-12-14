@@ -4,10 +4,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "dev": "astro dev",
+    "dev": "astro dev --open",
     "build": "astro check && astro build && pagefind --site dist && node copy-pagefind.mjs",
     "test": "npm run build && node --test",
-    "preview": "astro preview",
+    "preview": "astro preview --open",
     "sync": "astro sync",
     "astro": "astro",
     "format:check": "prettier --check .",
