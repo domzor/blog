@@ -1,45 +1,54 @@
 {
   "name": "blog",
-  "version": "0.0.3",
+  "version": "0.1.0",
   "private": true,
+  "type": "module",
   "scripts": {
-    "docusaurus": "docusaurus",
-    "start": "docusaurus start",
-    "build": "docusaurus build",
-    "swizzle": "docusaurus swizzle",
-    "deploy": "docusaurus deploy",
-    "clear": "docusaurus clear",
-    "serve": "docusaurus serve",
-    "write-translations": "docusaurus write-translations",
-    "write-heading-ids": "docusaurus write-heading-ids"
+    "dev": "astro dev",
+    "build": "astro check && astro build && pagefind --site dist && node copy-pagefind.mjs",
+    "test": "npm run build && node --test",
+    "preview": "astro preview",
+    "sync": "astro sync",
+    "astro": "astro",
+    "format:check": "prettier --check .",
+    "format": "prettier --write .",
+    "lint": "eslint ."
   },
   "dependencies": {
-    "@docusaurus/core": "3.10.2",
-    "@docusaurus/faster": "3.10.2",
-    "@docusaurus/preset-classic": "3.10.2",
-    "@mdx-js/react": "3.1.1",
-    "clsx": "2.1.1",
-    "prism-react-renderer": "2.4.1",
-    "react": "19.3.1",
-    "react-dom": "19.3.1"
+    "@astrojs/markdown-remark": "7.4.0",
+    "@astrojs/mdx": "8.2.0",
+    "@astrojs/rss": "4.0.20",
+    "@astrojs/sitemap": "3.7.8",
+    "@tailwindcss/vite": "4.3.5",
+    "astro": "7.5.1",
+    "dayjs": "1.11.23",
+    "lodash.kebabcase": "4.1.1",
+    "rehype-callouts": "2.2.0",
+    "satori": "0.65.0",
+    "sharp": "0.35.6",
+    "slugify": "1.6.9",
+    "tailwindcss": "4.3.5"
   },
   "devDependencies": {
-    "@docusaurus/module-type-aliases": "3.10.2",
-    "@docusaurus/types": "3.10.2"
-  },
-  "browserslist": {
-    "production": [
-      ">0.5%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 3 chrome version",
-      "last 3 firefox version",
-      "last 5 safari version"
-    ]
+    "@astrojs/check": "0.9.12",
+    "@pagefind/default-ui": "1.6.0",
+    "@shikijs/transformers": "4.6.1",
+    "@tailwindcss/typography": "0.5.20",
+    "@types/lodash.kebabcase": "4.1.9",
+    "@typescript-eslint/parser": "8.76.0",
+    "astro-link-validator": "1.2.3",
+    "eslint": "10.17.0",
+    "eslint-plugin-astro": "3.2.3",
+    "pagefind": "1.6.0",
+    "prettier": "3.10.3",
+    "prettier-plugin-astro": "0.14.1",
+    "prettier-plugin-tailwindcss": "0.8.1",
+    "typescript": "6.0.3"
   },
   "engines": {
-    "node": ">=20.0"
+    "node": "^24.16.0 || >=26.3.0"
+  },
+  "allowScripts": {
+    "fsevents": false
   }
 }

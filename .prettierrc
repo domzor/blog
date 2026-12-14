@@ -10,5 +10,16 @@
   "bracketSameLine": false,
   "arrowParens": "always",
   "requirePragma": false,
-  "singleAttributePerLine": false
+  "singleAttributePerLine": false,
+  "jsxSingleQuote": false,
+  "endOfLine": "lf",
+  "plugins": ["prettier-plugin-astro", "prettier-plugin-tailwindcss"],
+  "overrides": [
+    {
+      "files": "*.astro",
+      "options": {
+        "parser": "astro"
+      }
+    }
+  ]
 }
