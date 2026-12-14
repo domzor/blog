@@ -40,13 +40,11 @@ const rssHref = getAssetPath("rss.xml");
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <link rel="icon" href={getAssetPath("favicon.ico")} />
-    {
-      noindex ? (
-        <meta name="robots" content="noindex" />
-      ) : (
-        <link rel="canonical" href={canonicalURL} />
-      )
-    }
+    {noindex ? (
+      <meta name="robots" content="noindex" />
+    ) : (
+      <link rel="canonical" href={canonicalURL} />
+    )}
     <meta name="generator" content={Astro.generator} />
 
     <!-- Font -->
@@ -91,11 +89,9 @@ const rssHref = getAssetPath("rss.xml");
     <!-- Extra head content injected by child layouts (e.g. JSON-LD, article meta) -->
     <slot name="head" />
 
-    {
-      site.googleVerification && (
-        <meta name="google-site-verification" content={site.googleVerification} />
-      )
-    }
+    {site.googleVerification && (
+      <meta name="google-site-verification" content={site.googleVerification} />
+    )}
 
     <!--
       Inline FOUC-prevention script: sets data-theme on <html> before
@@ -118,9 +114,7 @@ const rssHref = getAssetPath("rss.xml");
 
     <CustomHead {title} {description} />
   </head>
-  <body
-    class="bg-background font-app text-foreground selection:bg-accent/75 selection:text-accent-foreground flex min-h-svh flex-col"
-  >
+  <body class="bg-background font-app text-foreground selection:bg-accent/75 selection:text-accent-foreground flex min-h-svh flex-col">
     <slot />
     <script>
       import "@/scripts/theme";
