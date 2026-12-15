@@ -1,6 +1,6 @@
 ---
 title: My top 10 games of 2025
-pubDatetime: 2025-12-31T00:00:00Z
+pubDatetime: 2025-12-31
 description: "You won't BELIEVE what's #1 (it's Monster Hunter, duh)"
 tags: [games]
 ---

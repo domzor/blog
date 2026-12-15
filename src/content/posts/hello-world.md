@@ -1,6 +1,6 @@
 ---
 title: Hello world!
-pubDatetime: 2025-12-28T00:00:00Z
+pubDatetime: 2025-12-28
 description: Hi! Welcome to my blog!
 tags: [yapping]
 ---
