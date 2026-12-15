@@ -7,9 +7,9 @@ export default defineAstroPaperConfig({
     description: "Writing is for nerds",
     author: "Dom van Blerk",
     profile: "https://bsky.app/profile/domzor.bsky.social",
-    ogImage: "logo.png",
+    ogImage: "og.webp",
     lang: "en",
-    timezone: "UTC",
+    timezone: "Africa/Johannesburg",
     dir: "ltr",
   },
   posts: {
@@ -19,7 +19,7 @@ export default defineAstroPaperConfig({
   features: {
     lightAndDarkMode: true,
     dynamicOgImage: true,
-    showArchives: true,
+    showArchives: false,
     showBackButton: true,
     editPost: { enabled: false },
     search: "pagefind",
