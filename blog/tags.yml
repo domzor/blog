@@ -1,9 +1,0 @@
-games:
-  label: games
-  permalink: /games
-  description: Yapping about video games
-
-yapping:
-  label: yapping
-  permalink: /yapping
-  description: Yapping for the sake of yapping

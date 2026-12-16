@@ -1,0 +1,8 @@
+---
+import { getRelativeLocaleUrl } from "astro:i18n";
+import StaticRedirect from "@/components/StaticRedirect.astro";
+
+const destination = getRelativeLocaleUrl("en", "posts/top-10-games-2025");
+---
+
+<StaticRedirect {destination} />

@@ -1,0 +1,32 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Header from "@/components/Header.astro";
+import Footer from "@/components/Footer.astro";
+
+type Props = {
+  destination: string;
+};
+
+const { destination } = Astro.props;
+---
+
+<Layout title="Page moved" noindex>
+  <Fragment slot="head">
+    <link rel="canonical" href={new URL(destination, Astro.site).href} />
+    <meta http-equiv="refresh" content={`0;url=${destination}`} />
+  </Fragment>
+  <Header />
+  <main id="main-content" class="app-layout my-8">
+    <p>
+      This page has moved.{" "}
+      <a href={destination} class="text-accent underline">
+        Continue to the new location
+      </a>
+      .
+    </p>
+    <script define:vars={{ destination }}>
+      window.location.replace(destination);
+    </script>
+  </main>
+  <Footer />
+</Layout>
