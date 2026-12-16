@@ -48,7 +48,7 @@ const isActive = (path: string) => {
       href={getRelativeLocaleUrl(locale, "")}
       class="text-xl leading-8 font-semibold flex flex-row flex-nowrap gap-2 items-center sm:text-2xl sm:leading-none hover:text-accent whitespace-nowrap z-10"
     >
-      <Image src={logo} alt="" class="w-8 h-8" />
+      <Image src={logo} alt="" loading="eager" class="w-8 h-8" />
       <span>{site.title}</span>
     </a>
     <nav
