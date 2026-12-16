@@ -61,6 +61,26 @@ test("404 metadata does not advertise a canonical URL", async () => {
   assert.match(home, /rel="canonical" href="https:\/\/domzor\.github\.io\/blog\/"/);
 });
 
+test("legacy post URLs redirect to their new URLs", async () => {
+  const sitemap = await readFile(path.join(root, "dist/sitemap-0.xml"), "utf8");
+
+  for (const slug of ["hello-world", "top-10-games-2025"]) {
+    const redirect = await readFile(path.join(root, "dist", slug, "index.html"), "utf8");
+    const destination = `/blog/posts/${slug}/`;
+
+    assert.match(redirect, /<meta name="robots" content="noindex">/);
+    assert.ok(redirect.includes(`<meta http-equiv="refresh" content="0;url=${destination}">`));
+    assert.ok(redirect.includes(`href="${destination}"`));
+    assert.match(redirect, /window\.location\.replace\(destination\)/);
+    assert.match(redirect, /<body class="bg-background font-app text-foreground/);
+    assert.match(redirect, /localStorage\.getItem\("theme"\)/);
+    assert.match(redirect, /<header\b/);
+    assert.match(redirect, /<footer\b/);
+    assert.ok(!sitemap.includes(`<loc>https://domzor.github.io/blog/${slug}/</loc>`));
+    assert.ok(sitemap.includes(`<loc>https://domzor.github.io${destination}</loc>`));
+  }
+});
+
 test("the Bluesky profile link renders an accessible icon", async () => {
   const home = await readFile(path.join(root, "dist/index.html"), "utf8");
   const link = home.match(

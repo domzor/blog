@@ -1,0 +1,8 @@
+---
+import { getRelativeLocaleUrl } from "astro:i18n";
+import StaticRedirect from "@/components/StaticRedirect.astro";
+
+const destination = getRelativeLocaleUrl("en", "posts/hello-world");
+---
+
+<StaticRedirect {destination} />

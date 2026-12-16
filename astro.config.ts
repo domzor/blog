@@ -14,13 +14,18 @@ import { transformerFileName } from "./src/utils/transformers/fileName";
 import { rehypeTableWrapper } from "./src/utils/rehypeTableWrapper";
 import config from "./astro-paper.config";
 
+const base = "/blog/";
+const redirectPaths = new Set(["hello-world", "top-10-games-2025"].map((slug) => `${base}${slug}`));
+
 export default defineConfig({
   site: config.site.url,
-  base: "/blog/",
+  base,
   integrations: [
     mdx(),
     sitemap({
-      filter: (page) => config.features?.showArchives !== false || !/\/archives\/?$/.test(page),
+      filter: (page) =>
+        !redirectPaths.has(new URL(page).pathname.replace(/\/+$/, "")) &&
+        (config.features?.showArchives !== false || !/\/archives\/?$/.test(page)),
     }),
     linkValidator(),
   ],
