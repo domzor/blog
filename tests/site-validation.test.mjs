@@ -66,7 +66,7 @@ test("legacy post URLs redirect to their new URLs", async () => {
 
   for (const slug of ["hello-world", "top-10-games-2025"]) {
     const redirect = await readFile(path.join(root, "dist", slug, "index.html"), "utf8");
-    const destination = `/blog/posts/${slug}/`;
+    const destination = `/blog/posts/2025/12/${slug}/`;
 
     assert.match(redirect, /<meta name="robots" content="noindex">/);
     assert.ok(redirect.includes(`<meta http-equiv="refresh" content="0;url=${destination}">`));
